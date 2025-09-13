@@ -1,5 +1,3 @@
-# 🧩 Guía completa de la estructura del microservicio `ecommerce-product-service`
-
 ```plaintext
 ecommerce-product-service/
 │
