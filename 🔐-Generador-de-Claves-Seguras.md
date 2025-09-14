@@ -155,5 +155,3 @@ python scripts/generate_secrets.py
 - [FastAPI Security](https://fastapi.tiangolo.com/tutorial/security/)
 
 ---
-
-**📝 Nota**: Este script es parte del sistema de seguridad del proyecto. Mantén siempre actualizada esta documentación cuando modifiques el script.
